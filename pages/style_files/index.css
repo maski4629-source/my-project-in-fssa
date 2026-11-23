@@ -5,19 +5,13 @@ header {
 }
 
 body {
-    /* background-color: wheat; */
     overflow-x: hidden;
-    touch-action:manipulation;
-    background:linear-gradient(180deg,blueviolet,blue,cornflowerblue,green,greenyellow,red,orange,yellow);
-    /* background-image: url("img_files/paper.gif"); */
-    /* position: relative;
-    position: absolute; */
-    /* justify-content: ; */
+    touch-action: manipulation;
+    background: linear-gradient(180deg, blueviolet, blue, cornflowerblue, green, greenyellow, red, orange, yellow);
 }
 
-p{
+p {
     font-size: 15px;
-    color:lite greenyellow
 }
 
 img {
@@ -25,7 +19,7 @@ img {
 }
 
 img:hover {
-    transform: scale(1.05)
+    transform:scale(1.05)
 }
 
 h2 {
@@ -38,7 +32,7 @@ h2 {
 
 h3 {
     color: rgb(0, 166, 249);
-    font-size:x-large
+    font-size: x-large
 }
 
 div {
@@ -59,6 +53,7 @@ header {
 
 nav {
     display: inline-flex;
+    margin-bottom: 5px;
 }
 
 .born_to_ride {
@@ -94,12 +89,12 @@ nav {
 }
 
 .bg_class {
-    background: url('/background_video_files/relaxbikes.mp4');
     background-position: center;
     background-repeat: no-repeat;
     width: 100%;
     position: absolute;
     bottom: 80px;
+    background: transparent;
 }
 
 #myVideo {
@@ -149,6 +144,7 @@ nav {
     border-width: 3px;
     border-style: solid;
     border-radius: 10px;
+    overflow: hidden;
 }
 
 .r15 {
@@ -188,6 +184,7 @@ nav {
     border-width: 3px;
     border-style: solid;
     border-radius: 10px;
+    overflow: hidden;
 }
 
 .sports {
@@ -203,10 +200,12 @@ nav {
     border-width: 3px;
     border-style: solid;
     border-radius: 10px;
+    overflow: hidden;
 }
 
 .mt {
-    margin-left: 40%;
+    text-align: center
+        /* margin-left: 40%; */
 }
 
 .why {
@@ -233,14 +232,14 @@ nav {
     margin-left: 16.5%;
 }
 
-.Multiple{
+.Multiple {
     display: inline-flex;
     margin-left: 17.2%;
 }
 
 .Secure {
     display: inline-flex;
-    margin-left:18%;
+    margin-left: 18%;
 }
 
 .guaranteed {
@@ -251,7 +250,7 @@ nav {
 
 .choose_a {
     display: inline-flex;
-    margin-left:8.5%;
+    margin-left: 8.5%;
     color: lightslategray;
 }
 
@@ -317,7 +316,7 @@ nav {
     margin-left: 15%;
 }
 
-.pick_1{
+.pick_1 {
     margin-left: 16%;
     display: inline-flex;
 }
@@ -331,22 +330,26 @@ nav {
     display: inline-flex;
     width: 23%;
     margin-left: 5%;
+    color: lightslategray;
 }
 
 .easily {
     display: inline-flex;
     margin-left: 3%;
     width: 20%;
+    color: lightslategray;
 }
 
 .find_the_pickup {
     display: inline-flex;
     margin-left: 2%;
+    color: lightslategray;
 }
 
 .we_do_not {
     display: inline-flex;
     margin-left: 8%;
+    color: lightslategray;
 }
 
 .motorcycle_tours {
@@ -392,14 +395,14 @@ nav {
     width: 125px;
 }
 
-.Cities_class{
-    display:flex;
+.Cities_class {
+    display: flex;
     justify-content: space-around;
 }
 
 .name_class {
-    display:inline-flex
-    /* justify-content: space-around; */
+    display: inline-flex
+        /* justify-content: space-around; */
 }
 
 .Ahmedabad_class {
@@ -450,20 +453,21 @@ nav {
     margin-left: 52%;
 }
 
-footer{
+footer {
     display: flex;
 }
 
-.ul_class li, a {
+.ul_class li,
+a {
     display: flex;
     text-decoration: none;
     list-style-type: none;
     font-size: 16px;
     font-weight: 600;
-    padding: 16px  0px 0px 0px;
+    padding: 16px 0px 0px 0px;
 }
 
-.footer-details{
+.footer-details {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -472,30 +476,30 @@ footer{
     margin-left: 20%;
 }
 
-.footer-mail{
+.footer-mail {
     display: flex;
     gap: 5px;
 }
 
-.footer_mail_a_tag{
+.footer_mail_a_tag {
     font-size: xx-large;
     color: black;
 }
 
-.footer_mail_a{
+.footer_mail_a {
     font-size: xx-large;
 }
 
-.footer-contact{
+.footer-contact {
     display: flex;
     gap: 5px;
 }
 
-.footer_cal_p{
+.footer_cal_p {
     font-size: xx-large;
     font-weight: 600;
 }
 
-.footer_img{
+.footer_img {
     margin-left: 8%;
 }
