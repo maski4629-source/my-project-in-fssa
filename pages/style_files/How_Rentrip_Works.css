@@ -10,16 +10,16 @@ h2 {
     transform: scale(1.05)
 }
 
-.born_to_ride:active{
+.born_to_ride:active {
     color: rebeccapurple;
 }
 
-nav{
-    display: inline-flex;
+nav {
+    display: flex;
 }
 
 .born_to_ride {
-    margin-left:20%;
+    margin-left: 20%;
     transition: all 0.3s;
     font-family: "Isometra", serif;
 }
@@ -52,11 +52,12 @@ header {
     justify-content: space-between;
 }
 
-.ul_class li, a {
+.ul_class li,
+a {
     display: -ms-inline-;
     text-decoration: none;
     list-style-type: none;
     font-size: 16px;
     font-weight: 600;
-    padding: 16px  0px 16px 0px;
+    padding: 16px 0px 16px 0px;
 }
